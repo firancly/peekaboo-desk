@@ -7,10 +7,112 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    header > h1, p aside > h2, nav > a[href=index.html], a[href=desk2.html] main
-    section > .notebook > h2, p #top-drawer.drawer > article > h2, p, ul > li*n
-    #left-drawer.drawer > figure > img[src=us.png][alt], figcaption ; p.song > a
-    #right-drawer.drawer > your content #bottom-drawer.drawer > your content
-    footer > p
+    <header>
+      <h1>our desk</h1>
+      <p>You mean the world to me <3</p>
+    </header>
+
+    <aside>
+      <h2>desks</h2>
+      <nav>
+        <a href="index.html">desk 1</a>
+        <a href="desk2.html">desk 2</a>
+      </nav>
+    </aside>
+
+    <main>
+      <section>
+        <input type="checkbox" id="lamp" class="sr-only" />
+        <label for="lamp" class="lamp" title="turn on the lamp">
+          <span class="lamp-base"></span>
+          <span class="lamp-shade"></span>
+        </label>
+
+        <div class="notebook">
+          <h2>welcome!</h2>
+          <p>open all drawers for some awesome discovery hehe</p>
+        </div>
+      </section>
+
+      <input type="checkbox" id="lamp" class="sr-only" />
+      <label for="lamp" class="lamp" title="turn on the lamp">
+        <span class="lamp-base"></span>
+        <span class="lamp-shade"></span>
+      </label>
+
+      <div class="drawer" id="top-drawer">
+        <input type="checkbox" id="toggle-top" class="drawer-toggle sr-only" />
+        <label for="toggle-top" class="drawer-pull" title="open drawer"></label>
+        <article>
+          <h2>things i remember about you</h2>
+          <p>ton of stuff</p>
+          <ul>
+            <li>
+              you used to pretend to clean your shoes while waiting for me
+            </li>
+            <li>your mom used to be on my side always &gt;.&lt;</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="drawer" id="left-drawer">
+        <input type="checkbox" id="toggle-left" class="drawer-toggle sr-only" />
+        <label
+          for="toggle-left"
+          class="drawer-pull"
+          title="open drawer"
+        ></label>
+        <figure>
+          <img src="us.png" alt="our drawing" />
+          <figcaption>drawing i made of us haha</figcaption>
+        </figure>
+        <p class="song">
+          <a
+            href="https://open.spotify.com/album/3ldLmrvE6OL5rJ36zRqhKo"
+            target="_blank"
+            rel="noopener"
+            >our song!</a
+          >
+        </p>
+      </div>
+
+      <div class="drawer" id="right-drawer">
+        <input
+          type="checkbox"
+          id="toggle-right"
+          class="drawer-toggle sr-only"
+        />
+        <label
+          for="toggle-right"
+          class="drawer-pull"
+          title="open drawer"
+        ></label>
+        <article>
+          <h2>right drawer</h2>
+          <p>your content here</p>
+        </article>
+      </div>
+
+      <div class="drawer" id="bottom-drawer">
+        <input
+          type="checkbox"
+          id="toggle-bottom"
+          class="drawer-toggle sr-only"
+        />
+        <label
+          for="toggle-bottom"
+          class="drawer-pull"
+          title="open drawer"
+        ></label>
+        <article>
+          <h2>bottom drawer</h2>
+          <p>your content here</p>
+        </article>
+      </div>
+    </main>
+
+    <footer>
+      <p>made with love by fred</p>
+    </footer>
   </body>
 </html>
