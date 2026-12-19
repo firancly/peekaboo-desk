@@ -4,7 +4,7 @@ A top-down desk with secret drawers that slide open on hover, full of memories. 
 
 Made for Hack Club Advent, day 5.
 
-**Live:** (add your GitHub Pages link here)
+**Live:** [firancly.github.io/peekaboo-desk](https://firancly.github.io/peekaboo-desk/)
 
 ## How to use
 
