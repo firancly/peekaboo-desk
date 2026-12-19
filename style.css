@@ -423,3 +423,16 @@ body:has(#lamp:checked) {
     transition: none;
   }
 }
+
+.poem {
+  margin: 0;
+  white-space: pre-line;
+  font-style: italic;
+  font-size: 0.85rem;
+  line-height: 0.7;
+}
+
+#bottom-drawer article {
+  max-height: 100%;
+  overflow-y: auto;
+}
